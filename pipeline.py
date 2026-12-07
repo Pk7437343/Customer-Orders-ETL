@@ -6,6 +6,7 @@ from db import load_data
 def extract():
     df = pd.read_csv("customer_orders.csv")
     df.columns = df.columns.str.strip()
+    df = df.replace("-", pd.NA)
     return df
 
 def clean_data(df, reject_df):

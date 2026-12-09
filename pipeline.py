@@ -4,7 +4,7 @@ from transformation import transform_data
 from db import load_data
 
 def extract():
-    df = pd.read_csv("customer_orders.csv")
+    df = pd.read_csv("customer_orders_day2.csv")
     df.columns = df.columns.str.strip()
     df = df.replace("-", pd.NA)
     return df
@@ -58,12 +58,12 @@ def main():
     print("Transformations")
     final_df = transform_data(clean_df)
 
-    final_df.to_csv("cleaned_customer_orders.csv",index=False)
+    final_df.to_csv("cleaned_customer_orders_day2.csv",index=False)
 
        
     print("Loading To MySQL")
-    load_data(final_df,"customer_orders")
-    print(reject_df.columns)
+    load_data(final_df,"customer_orders_day2")
+    print(reject_df.columns)  
     reconciliation(raw_df,reject_df,final_df) 
     print("success")
 

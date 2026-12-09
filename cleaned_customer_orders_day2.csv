@@ -1,0 +1,9 @@
+Order_ID,Customer_ID,Customer_Name,Email,Order_Date,Product_Category,Quantity,Unit_Price,State,Order_Amount,Customer_Segment
+ORD1001,C1001,John Smith,john.smith@email.com,2024-01-15,Electronics,3,15500,Maharashtra,46500,Gold
+ORD1002,C1002,Mary Jones,mary.jones@email.com,2024-02-20,Furniture,2,26000,Karnataka,52000,Premium
+ORD1015,C1015,Rahul Sharma,rahul.sharma@email.com,2024-12-10,Electronics,1,45000,Delhi,45000,Gold
+ORD1016,C1016,Priya Verma,priya.verma@email.com,2024-12-11,Books,5,800,Uttar Pradesh,4000,Standard
+ORD1017,C1017,Amit Kumar,amit.kumar@email.com,2024-12-12,Toys,3,2500,Gujarat,7500,Silver
+ORD1018,C1018,Sneha Patel,sneha.patel@email.com,2024-12-12,Furniture,1,35000,Maharashtra,35000,Gold
+ORD1019,C1019,Rohit Gupta,rohit.gupta@email.com,2024-12-13,Electronics,2,22000,West Bengal,44000,Gold
+ORD1020,C1020,Neha Agarwal,neha.agarwal@email.com,2024-12-14,Books,8,600,Karnataka,4800,Standard
